@@ -162,12 +162,7 @@ Future development will focus on:
 ---
 
 ## Live Demo
-
-Add your deployed URL here.
-
-```text
 https://tensorvista.vercel.app
-```
 
 ---
 
