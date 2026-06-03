@@ -4,6 +4,8 @@ Interactive visualizations for mathematics, machine learning, and artificial int
 
 TensorVista is an educational visualization platform designed to help students build intuition through simulation, experimentation, and visual exploration. Instead of focusing on formulas alone, TensorVista aims to make mathematical and AI concepts interactive and easier to understand.
 
+> Note: The `node_modules` directory is intentionally excluded from version control. Install project dependencies using `npm install` after cloning the repository.
+
 ## Vision
 
 Many concepts in mathematics and machine learning are difficult because they are often taught abstractly.
@@ -164,7 +166,7 @@ Future development will focus on:
 Add your deployed URL here.
 
 ```text
-https://your-tensorvista-url.vercel.app
+https://tensorvista.vercel.app
 ```
 
 ---
